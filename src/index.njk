@@ -1,0 +1,165 @@
+---
+layout: layout.njk
+title: Kawoteka — kawa parzona bez pośpiechu
+---
+<!-- PASEK GÓRNY -->
+<div class="bg-cream border-b border-ink/10 text-xs">
+  <div class="container-page flex flex-col sm:flex-row items-center justify-between gap-2 py-2.5">
+    <p class="text-coffee-dark/80">Wrocław, Polska · otwieramy niedługo</p>
+    <div class="flex items-center gap-4">
+      <a href="https://instagram.com/kawoteka" target="_blank" rel="noopener" class="hover:text-gold transition-colors">Instagram</a>
+      <a href="https://tiktok.com/@kawoteka" target="_blank" rel="noopener" class="hover:text-gold transition-colors">TikTok</a>
+      <a href="mailto:czesc@kawoteka.pl" class="hover:text-gold transition-colors">Kontakt</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAGŁÓWEK -->
+<header class="bg-cream sticky top-0 z-30 border-b border-ink/10">
+  <div class="container-page flex items-center justify-between py-4">
+    <a href="/" class="flex items-center gap-2.5" aria-label="Kawoteka - strona główna">
+      <svg width="30" height="30" viewBox="0 0 48 48" class="text-coffee-dark flex-shrink-0" aria-hidden="true">
+        <path d="M10 18 h22 v14 a11 11 0 0 1 -11 11 h0 a11 11 0 0 1 -11 -11 Z" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M32 22 h4 a5 5 0 0 1 0 10 h-4" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      </svg>
+      <span class="font-display text-xl font-semibold tracking-tight text-coffee-dark">Kawoteka</span>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-coffee-dark">
+      <a href="#o-marce" class="hover:text-gold transition-colors">O nas</a>
+      <a href="#oferta" class="hover:text-gold transition-colors">Oferta</a>
+      <a href="#warsztaty" class="hover:text-gold transition-colors">Warsztaty</a>
+    </nav>
+
+    <a href="#zapis" class="btn-outline-dark hidden sm:inline-flex !py-2 !px-5 text-xs">Zapisz się</a>
+
+    <button id="menu-toggle" class="md:hidden text-coffee-dark" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+
+  <nav id="mobile-menu" class="md:hidden hidden border-t border-ink/10 bg-cream">
+    <div class="container-page flex flex-col py-3 text-sm font-medium text-coffee-dark">
+      <a href="#o-marce" class="py-2">O nas</a>
+      <a href="#oferta" class="py-2">Oferta</a>
+      <a href="#warsztaty" class="py-2">Warsztaty</a>
+      <a href="#zapis" class="py-2">Zapisz się</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="relative bg-ink text-cream overflow-hidden">
+    <div class="absolute inset-0 opacity-[0.07]" aria-hidden="true"
+         style="background-image: radial-gradient(circle at 1px 1px, currentColor 1px, transparent 0); background-size: 22px 22px;"></div>
+    <div class="container-page relative py-24 sm:py-32 lg:py-40 text-center">
+      <p class="eyebrow mb-5">Specialty coffee · otwieramy niedługo</p>
+      <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl text-cream leading-[1.05] max-w-4xl mx-auto">
+        Kawa parzona<br class="hidden sm:block"> bez pośpiechu.
+      </h1>
+      <p class="mt-7 text-base sm:text-lg text-cream/70 max-w-xl mx-auto">
+        Jedna dobra filiżanka zamiast dziesięciu pospiesznych. Ziarna wybrane z uwagą, parzenie jak rytuał.
+      </p>
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#zapis" class="btn-gold w-full sm:w-auto">Zapisz się na start</a>
+        <a href="#oferta" class="btn-outline w-full sm:w-auto">Zobacz ofertę</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section class="bg-forest text-cream" id="oferta">
+    <div class="container-page py-20 sm:py-24">
+      <div class="max-w-xl mb-14">
+        <p class="eyebrow mb-4">Co szykujemy</p>
+        <h2 class="text-cream text-3xl sm:text-4xl">Trzy rzeczy, na które warto poczekać.</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
+        <article class="border-t border-cream/20 pt-6">
+          <div class="text-gold mb-5" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="32" height="32"><ellipse cx="24" cy="24" rx="12" ry="18" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 6 v36" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <h3 class="text-cream text-xl mb-3">Kawa ziarnista</h3>
+          <p class="text-cream/70 text-sm leading-relaxed">Mikropartie z pojedynczych plantacji, wypalane pod konkretne metody parzenia. Data wypału zamiast terminu ważności za rok.</p>
+        </article>
+
+        <article class="border-t border-cream/20 pt-6">
+          <div class="text-gold mb-5" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="32" height="32"><path d="M14 10 h20 v10 l-8 10 v8 h-4 v-8 l-8 -10 Z" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <h3 class="text-cream text-xl mb-3">Akcesoria do parzenia</h3>
+          <p class="text-cream/70 text-sm leading-relaxed">Dripper, waga, czajnik ze skośnym dzióbkiem — sprzęt, którego sami używamy w domu i który realnie zmienia smak w filiżance.</p>
+        </article>
+
+        <article class="border-t border-cream/20 pt-6">
+          <div class="text-gold mb-5" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="32" height="32"><circle cx="16" cy="30" r="5" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="32" cy="30" r="5" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="14" r="5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <h3 class="text-cream text-xl mb-3" id="warsztaty">Warsztaty degustacyjne</h3>
+          <p class="text-cream/70 text-sm leading-relaxed">Kameralne spotkania przy jednym stole — cupping, rozmowa o pochodzeniu kawy i wspólne parzenie kilkoma metodami naraz.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- O MARCE -->
+  <section class="bg-cream" id="o-marce">
+    <div class="container-page py-20 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+      <div class="lg:col-span-4">
+        <p class="eyebrow mb-4">Filozofia</p>
+        <h2 class="text-3xl sm:text-4xl">Jakość zamiast ilości.</h2>
+      </div>
+      <div class="lg:col-span-7 lg:col-start-6 space-y-5 text-coffee-dark/80 text-base sm:text-lg leading-relaxed">
+        <p>Nie gonimy za skalą. Kawoteka powstała z przekonania, że kawa specialty zasługuje na spokój — od selekcji plantacji, przez wypalanie małymi partiami, po sam moment parzenia w domu.</p>
+        <p>Zamiast promocji i wyprzedaży wolimy rozmowę: o pochodzeniu ziarna, o metodzie parzenia, o tym, dlaczego dana kawa smakuje tak, a nie inaczej. Slow coffee to dla nas nie hasło marketingowe, tylko sposób picia kawy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="bg-coffee-dark text-cream" id="zapis">
+    <div class="container-page py-20 sm:py-24 text-center max-w-2xl mx-auto">
+      <p class="eyebrow mb-4">Bądź pierwszy</p>
+      <h2 class="text-cream text-3xl sm:text-4xl mb-4">Zostaw e-mail, damy znać, gdy otworzymy drzwi.</h2>
+      <p class="text-cream/70 mb-10">Żadnego spamu — tylko wiadomość, gdy ruszy sprzedaż i zapiszemy Cię na pierwsze warsztaty.</p>
+
+      <!--
+        Formularz podpięty pod Web3Forms (https://web3forms.com).
+        Zastąp wartość poniżej swoim kluczem "Access Key" z panelu Web3Forms.
+      -->
+      <form class="newsletter-form flex flex-col sm:flex-row gap-3 justify-center" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="WSTAW-SWOJ-ACCESS-KEY-Z-WEB3FORMS">
+        <input type="hidden" name="subject" value="Nowy zapis na newsletter - Kawoteka">
+        <label class="sr-only" for="email">Adres e-mail</label>
+        <input type="email" id="email" name="email" placeholder="twoj@email.pl" required
+               class="flex-1 sm:max-w-xs px-4 py-3 rounded-sm text-ink placeholder:text-ink/40 focus:outline-none focus:ring-2 focus:ring-gold">
+        <button type="submit" class="btn-gold">Zapisz mnie</button>
+      </form>
+      <p class="form-status mt-4 text-sm text-cream/80" data-form-status hidden></p>
+    </div>
+  </section>
+</main>
+
+<!-- STOPKA -->
+<footer class="bg-ink text-cream/60">
+  <div class="container-page py-14 grid grid-cols-1 sm:grid-cols-3 gap-10">
+    <div>
+      <span class="font-display text-lg font-semibold text-cream block mb-2">Kawoteka</span>
+      <p class="text-sm">Kawa specialty, parzona bez pośpiechu.<br>Wrocław, Polska</p>
+    </div>
+    <div>
+      <p class="eyebrow mb-3 text-cream/50">Śledź nas</p>
+      <a href="https://instagram.com/kawoteka" target="_blank" rel="noopener" class="block text-sm mb-2 hover:text-gold transition-colors">Instagram</a>
+      <a href="https://tiktok.com/@kawoteka" target="_blank" rel="noopener" class="block text-sm hover:text-gold transition-colors">TikTok</a>
+    </div>
+    <div>
+      <p class="eyebrow mb-3 text-cream/50">Kontakt</p>
+      <a href="mailto:czesc@kawoteka.pl" class="block text-sm hover:text-gold transition-colors">czesc@kawoteka.pl</a>
+    </div>
+  </div>
+  <div class="border-t border-cream/10">
+    <p class="container-page py-6 text-xs text-center">© {{ year }} Kawoteka. Wszystkie prawa zastrzeżone.</p>
+  </div>
+</footer>
